@@ -51,15 +51,15 @@ description: 使用模板创建基于 nuoyanlib 的网易基岩版 MC 模组，�
 
 ## 代码风格
 
+在遵守 [ny-python-style](../misc/ny-python-style/SKILL.md) 的前提下，还需遵守以下风格：
+
 - 使用 `@nyl.event` 装饰器进行事件监听，函数名与事件名一致；继承 `BaseClient` / `BaseServer` 后，编写一个与引擎事件同名的函数即可使用该事件，无需装饰器；自定义事件需注册到 `common.constant` 的 `ClientEvent` / `ServerEvent` 枚举中；使用 `args.<arg_name>` 获取事件参数。
 - 自定义枚举通过 `nyl.IntEnum` / `nyl.StrEnum` 创建，枚举值命名使用大写字母和下划线，优先使用 `auto()` 生成枚举值。
 - UI 类的属性初始化写在 `__init__()` 方法而不是 `Create()` 。
 
 ## 测试
 
-1. 读取 [mcdk-mcp-game-testing-workflow](../mcdk-mcp-game-testing-workflow/SKILL.md) 。
-2. 通过 [mcdk](E:\MCMod\Tools\mcdk.exe) 启动游戏，将工作目录设为项目根目录。
-3. 遵循 mcdk-mcp-game-testing-workflow 的工作流完成测试，验收结果并汇报。
+读取并遵守 [mcdk-mcp-game-testing-workflow](../mcdk-mcp-game-testing-workflow/SKILL.md) ，使用 MCDK MCP 进行测试。
 
 禁止：
 

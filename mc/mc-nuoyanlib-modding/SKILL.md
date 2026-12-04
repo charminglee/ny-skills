@@ -57,6 +57,10 @@ description: 使用模板创建基于 nuoyanlib 的网易基岩版 MC 模组，�
 - 自定义枚举通过 `nyl.IntEnum` / `nyl.StrEnum` 创建，枚举值命名使用大写字母和下划线，优先使用 `auto()` 生成枚举值。
 - UI 类的属性初始化写在 `__init__()` 方法而不是 `Create()` 。
 
+## 编写代码前
+
+- 优先在 nuoyanlib 中查找接口，使用封装好的功能； nuoyanlib 无法满足需求时再使用 MCDK MCP 查找 ModSDK 接口。
+
 ## 测试
 
 读取并遵守 [mcdk-mcp-game-testing-workflow](../mcdk-mcp-game-testing-workflow/SKILL.md) ，使用 MCDK MCP 进行测试。
